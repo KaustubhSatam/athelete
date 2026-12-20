@@ -1052,7 +1052,7 @@
     <div class="logo">Hybrid<span>Athlete</span></div>
     <div class="header-badge" id="dayBadge">TODAY</div>
   </div>
-  <div class="header-sub">143kg → 85kg · Body Recomp · Performance · Longevity</div>
+  <div class="header-sub">143kg → 85kg · Fat Loss · Strength · Endurance</div>
   <nav>
     <button class="tab-btn active" onclick="openTab('today',this)">Today</button>
     <button class="tab-btn" onclick="openTab('restart',this)">Restart</button>
@@ -1879,7 +1879,7 @@
       <div class="tl-item">
         <div class="tl-dot"></div>
         <div class="tl-period">Month 12</div>
-        <div class="tl-text">Target 85kg with maintained strength, improved mobility, and strong muscle retention.</div>
+        <div class="tl-text">Target 85kg with stronger lifts, better endurance, improved mobility, and strong muscle retention.</div>
       </div>
     </div>
   </div>
@@ -1895,8 +1895,8 @@
       <div class="track-item"><div class="t-val">3 months</div><div class="t-lbl">Blood Work</div></div>
     </div>
     <div class="divider"></div>
-    <div class="card-title" style="font-size:14px;margin-bottom:8px;">Track These Lifts</div>
-    <div class="list-body"><ul><li>Back Squat (5RM)</li><li>Deadlift (5RM)</li><li>Pull-Up (max reps)</li></ul></div>
+    <div class="card-title" style="font-size:14px;margin-bottom:8px;">Track These Lifts and Engine</div>
+    <div class="list-body"><ul><li>Back Squat (5RM)</li><li>Deadlift (5RM)</li><li>Pull-Up (max reps)</li><li>Endurance: Zone 2 minutes per session and a 5 km time every 4 weeks</li></ul></div>
   </div>
 
 </section>
@@ -2099,7 +2099,7 @@
       else if (t === 'To lose kg') v.textContent = Math.max(0, w - GOAL_WEIGHT).toFixed(1).replace(/\.0$/, '');
       else if (t === 'Months' || t === 'Day streak') { l.textContent = 'Day streak'; v.textContent = streak(); }
     });
-    const hs = document.querySelector('.header-sub'); if (hs) hs.textContent = w + 'kg → ' + GOAL_WEIGHT + 'kg · Body Recomp · Performance · Longevity';
+    const hs = document.querySelector('.header-sub'); if (hs) hs.textContent = w + 'kg → ' + GOAL_WEIGHT + 'kg · Fat Loss · Strength · Endurance';
     updateReview();
   }
 
@@ -2363,7 +2363,6 @@
     buildTitles(); buildToday(); initTicks(); buildRestartDate(); buildExtras(); refreshWeightViews();
     const t = lsGet('lastTab', null); if (t && document.getElementById(t)) openTab(t);
   });
-
 </script>
 </body>
 </html>
